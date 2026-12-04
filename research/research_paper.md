@@ -18,7 +18,7 @@ Raw real estate CRM and listing tables separate client demographics from propert
 
 ## 5. Dataset Description
 - **Clients (`data/raw/clients.csv`)**: `2,000` rows, `12` columns (`client_id`, `client_type`, `first_name`, `last_name`, `date_of_birth`, `gender`, `country`, `region`, `acquisition_purpose`, `satisfaction_score`, `loan_applied`, `referral_channel`). Zero duplicate `client_id` values.
-- **Properties (`data/raw/properties.csv`)**: `9,244` rows, `9` columns (`listing_id`, `tower_number`, `transaction_date`, `unit_category`, `unit_number`, `floor_area_sqft`, `sale_price`, `listing_status`, `client_ref`). Zero duplicate `listing_id` values; `7,315` `Sold` and `1,929` `Available`.
+- **Properties (`data/raw/properties.csv`)**: `10,000` rows, `9` columns (`listing_id`, `tower_number`, `transaction_date`, `unit_category`, `unit_number`, `floor_area_sqft`, `sale_price`, `listing_status`, `client_ref`). Zero duplicate `listing_id` values; `7,305` `Sold` and `2,695` `Available` (`0` invalid statuses; `2,695` missing `client_ref` values correspond 1-to-1 with `Available` listings).
 - **Referential Integrity**: All `2,000` clients have at least one `Sold` property (`0` clients without sold properties; `0` orphan `client_ref` values).
 
 ## 6. Data Preprocessing
@@ -90,7 +90,7 @@ Cluster 2 (`n=48`) exhibits the highest repeat purchase frequency (`7.38` units/
 - Time-series cohort analysis using `transaction_date`.
 
 ## 21. Conclusion
-The validated pipeline reliably segments 2,000 real estate buyers into four reproducible (`ARI = 0.9083`), business-actionable profiles, fully integrated into an interactive Streamlit BI platform.
+The validated pipeline segments 2,000 real estate buyers into four business-actionable profiles (`560`, `728`, `48`, and `664` buyers) with bootstrap clustering stability ARI `0.9083` (10-seed mean ARI `0.7986`). Note that ARI measures partition agreement/stability rather than supervised classification accuracy, and `K=4` is a business-oriented segmentation choice rather than the statistically highest-Silhouette solution (`K=3` achieves `0.1604` vs `0.1203` for `K=4`).
 
 ## 22. References
 - Pedregosa et al. (2011). Scikit-learn: Machine Learning in Python. *JMLR*, 12, 2825–2830.
