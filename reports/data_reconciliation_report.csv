@@ -1,0 +1,9 @@
+Stage,Records
+Original raw property records,10000
+Exact duplicate property records,0
+Invalid property records,0
+Missing critical identifiers (listing_id),0
+Other excluded records,0
+Final retained property records,10000
+Sold records,7305
+Available records (client_ref missing),2695

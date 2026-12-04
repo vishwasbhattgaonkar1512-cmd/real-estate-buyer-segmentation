@@ -1,0 +1,197 @@
+{
+  "k_evaluation": [
+    {
+      "algorithm": "KMeans",
+      "k": 2,
+      "inertia": 20442.07,
+      "silhouette": 0.1582,
+      "davies_bouldin": 2.0898,
+      "calinski_harabasz": 419.09,
+      "min_cluster_pct": 45.2,
+      "max_cluster_pct": 54.8
+    },
+    {
+      "algorithm": "Hierarchical_Ward",
+      "k": 2,
+      "inertia": null,
+      "silhouette": 0.1098,
+      "davies_bouldin": 2.4792,
+      "calinski_harabasz": 291.54,
+      "min_cluster_pct": 46.65,
+      "max_cluster_pct": 53.35
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 3,
+      "inertia": 18200.97,
+      "silhouette": 0.1604,
+      "davies_bouldin": 1.7205,
+      "calinski_harabasz": 358.18,
+      "min_cluster_pct": 2.4,
+      "max_cluster_pct": 52.25
+    },
+    {
+      "algorithm": "Hierarchical_Ward",
+      "k": 3,
+      "inertia": null,
+      "silhouette": 0.1172,
+      "davies_bouldin": 1.9737,
+      "calinski_harabasz": 281.77,
+      "min_cluster_pct": 2.05,
+      "max_cluster_pct": 51.3
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 4,
+      "inertia": 16930.02,
+      "silhouette": 0.1203,
+      "davies_bouldin": 1.9911,
+      "calinski_harabasz": 306.53,
+      "min_cluster_pct": 2.4,
+      "max_cluster_pct": 36.4
+    },
+    {
+      "algorithm": "Hierarchical_Ward",
+      "k": 4,
+      "inertia": null,
+      "silhouette": 0.0875,
+      "davies_bouldin": 1.9607,
+      "calinski_harabasz": 250.25,
+      "min_cluster_pct": 2.05,
+      "max_cluster_pct": 46.65
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 5,
+      "inertia": 15909.43,
+      "silhouette": 0.1082,
+      "davies_bouldin": 2.0131,
+      "calinski_harabasz": 276.52,
+      "min_cluster_pct": 2.3,
+      "max_cluster_pct": 28.35
+    },
+    {
+      "algorithm": "Hierarchical_Ward",
+      "k": 5,
+      "inertia": null,
+      "silhouette": 0.0774,
+      "davies_bouldin": 2.112,
+      "calinski_harabasz": 229.44,
+      "min_cluster_pct": 2.05,
+      "max_cluster_pct": 35.45
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 6,
+      "inertia": 15118.28,
+      "silhouette": 0.1133,
+      "davies_bouldin": 2.0725,
+      "calinski_harabasz": 253.54,
+      "min_cluster_pct": 2.25,
+      "max_cluster_pct": 22.75
+    },
+    {
+      "algorithm": "Hierarchical_Ward",
+      "k": 6,
+      "inertia": null,
+      "silhouette": 0.088,
+      "davies_bouldin": 2.1468,
+      "calinski_harabasz": 221.22,
+      "min_cluster_pct": 2.05,
+      "max_cluster_pct": 27.95
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 7,
+      "inertia": 14549.16,
+      "silhouette": 0.1047,
+      "davies_bouldin": 2.055,
+      "calinski_harabasz": 232.43,
+      "min_cluster_pct": 2.25,
+      "max_cluster_pct": 18.35
+    },
+    {
+      "algorithm": "Hierarchical_Ward",
+      "k": 7,
+      "inertia": null,
+      "silhouette": 0.0831,
+      "davies_bouldin": 2.1412,
+      "calinski_harabasz": 200.51,
+      "min_cluster_pct": 2.05,
+      "max_cluster_pct": 27.95
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 8,
+      "inertia": 14119.6,
+      "silhouette": 0.1033,
+      "davies_bouldin": 2.0322,
+      "calinski_harabasz": 213.84,
+      "min_cluster_pct": 2.25,
+      "max_cluster_pct": 17.1
+    },
+    {
+      "algorithm": "Hierarchical_Ward",
+      "k": 8,
+      "inertia": null,
+      "silhouette": 0.0721,
+      "davies_bouldin": 2.2442,
+      "calinski_harabasz": 185.56,
+      "min_cluster_pct": 2.05,
+      "max_cluster_pct": 19.75
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 9,
+      "inertia": 13756.85,
+      "silhouette": 0.0984,
+      "davies_bouldin": 2.0864,
+      "calinski_harabasz": 198.51,
+      "min_cluster_pct": 2.3,
+      "max_cluster_pct": 15.0
+    },
+    {
+      "algorithm": "Hierarchical_Ward",
+      "k": 9,
+      "inertia": null,
+      "silhouette": 0.0772,
+      "davies_bouldin": 2.3058,
+      "calinski_harabasz": 174.7,
+      "min_cluster_pct": 2.05,
+      "max_cluster_pct": 18.7
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 10,
+      "inertia": 13408.59,
+      "silhouette": 0.1004,
+      "davies_bouldin": 2.1678,
+      "calinski_harabasz": 186.69,
+      "min_cluster_pct": 2.25,
+      "max_cluster_pct": 16.0
+    },
+    {
+      "algorithm": "Hierarchical_Ward",
+      "k": 10,
+      "inertia": null,
+      "silhouette": 0.0689,
+      "davies_bouldin": 2.1943,
+      "calinski_harabasz": 164.37,
+      "min_cluster_pct": 2.05,
+      "max_cluster_pct": 18.7
+    }
+  ],
+  "stability_ari_10_seeds": [
+    0.8782,
+    0.5498,
+    0.5878,
+    0.9346,
+    0.9652,
+    1.0,
+    0.3144,
+    0.8782,
+    0.8782,
+    1.0
+  ],
+  "mean_ari": 0.7986
+}

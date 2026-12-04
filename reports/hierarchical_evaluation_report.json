@@ -1,0 +1,15 @@
+{
+  "n_clusters": 4,
+  "linkage": "ward",
+  "metric": "euclidean",
+  "n_samples": 2000,
+  "silhouette_score": 0.0875,
+  "davies_bouldin_index": 1.9607,
+  "calinski_harabasz_score": 250.2543,
+  "cluster_size_distribution": {
+    "0": 933,
+    "1": 709,
+    "2": 41,
+    "3": 317
+  }
+}

@@ -1,0 +1,11 @@
+metric,value
+clients_raw_rows,2000
+clients_clean_rows,2000
+clients_duplicate_ids,0
+properties_raw_rows,10000
+properties_clean_rows,10000
+properties_duplicate_listing_ids,0
+sold_properties,7305
+available_properties,2695
+total_clients_with_sold_properties,2000
+orphan_client_refs_in_properties,0

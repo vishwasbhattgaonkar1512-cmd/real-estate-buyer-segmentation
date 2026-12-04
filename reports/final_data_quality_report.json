@@ -1,0 +1,163 @@
+{
+  "clients_raw_rows": 2000,
+  "clients_clean_rows": 2000,
+  "clients_columns": [
+    "client_id",
+    "client_type",
+    "first_name",
+    "last_name",
+    "date_of_birth",
+    "gender",
+    "country",
+    "region",
+    "acquisition_purpose",
+    "satisfaction_score",
+    "loan_applied",
+    "referral_channel"
+  ],
+  "clients_missing_values": {
+    "client_id": 0,
+    "client_type": 0,
+    "first_name": 0,
+    "last_name": 0,
+    "date_of_birth": 0,
+    "gender": 0,
+    "country": 0,
+    "region": 0,
+    "acquisition_purpose": 0,
+    "satisfaction_score": 0,
+    "loan_applied": 0,
+    "referral_channel": 0
+  },
+  "clients_duplicate_rows": 0,
+  "clients_duplicate_ids": 0,
+  "properties_raw_rows": 10000,
+  "properties_clean_rows": 10000,
+  "properties_columns": [
+    "listing_id",
+    "tower_number",
+    "transaction_date",
+    "unit_category",
+    "unit_number",
+    "floor_area_sqft",
+    "sale_price",
+    "listing_status",
+    "client_ref"
+  ],
+  "properties_missing_values": {
+    "listing_id": 0,
+    "tower_number": 0,
+    "transaction_date": 0,
+    "unit_category": 0,
+    "unit_number": 0,
+    "floor_area_sqft": 0,
+    "sale_price": 0,
+    "listing_status": 0,
+    "client_ref": 2695
+  },
+  "properties_duplicate_rows": 0,
+  "properties_duplicate_listing_ids": 0,
+  "listing_status_counts": {
+    "Sold": 7305,
+    "Available": 2695
+  },
+  "cleaning_pipeline_report": {
+    "clients": {
+      "raw_rows": 2000,
+      "cleaned_rows": 2000,
+      "columns": [
+        "client_id",
+        "client_type",
+        "first_name",
+        "last_name",
+        "date_of_birth",
+        "gender",
+        "country",
+        "region",
+        "acquisition_purpose",
+        "satisfaction_score",
+        "loan_applied",
+        "referral_channel",
+        "date_of_birth_parsed",
+        "age",
+        "client_type_prd",
+        "acquisition_purpose_prd"
+      ],
+      "missing_values": {
+        "client_id": 0,
+        "client_type": 0,
+        "first_name": 0,
+        "last_name": 0,
+        "date_of_birth": 0,
+        "gender": 0,
+        "country": 0,
+        "region": 0,
+        "acquisition_purpose": 0,
+        "satisfaction_score": 0,
+        "loan_applied": 0,
+        "referral_channel": 0
+      },
+      "duplicate_client_ids_removed": 0,
+      "unique_client_ids": 2000,
+      "invalid_birth_dates": 0,
+      "invalid_ages_imputed": 0,
+      "invalid_satisfaction_scores": 0,
+      "age_outliers_iqr": {
+        "count": 0,
+        "lower_bound": -2.81,
+        "upper_bound": 113.69
+      }
+    },
+    "properties": {
+      "raw_rows": 10000,
+      "cleaned_rows": 10000,
+      "columns": [
+        "listing_id",
+        "tower_number",
+        "transaction_date",
+        "unit_category",
+        "unit_number",
+        "floor_area_sqft",
+        "sale_price",
+        "listing_status",
+        "client_ref",
+        "transaction_date_parsed",
+        "sale_price_numeric"
+      ],
+      "missing_values": {
+        "listing_id": 0,
+        "tower_number": 0,
+        "transaction_date": 0,
+        "unit_category": 0,
+        "unit_number": 0,
+        "floor_area_sqft": 0,
+        "sale_price": 0,
+        "listing_status": 0,
+        "client_ref": 2695
+      },
+      "duplicate_listing_ids_removed": 0,
+      "unique_listing_ids": 10000,
+      "invalid_transaction_dates": 0,
+      "invalid_sale_prices": 0,
+      "sold_listings": 7305,
+      "available_listings": 2695,
+      "missing_client_ref": 2695,
+      "sale_price_outliers_iqr": {
+        "count": 0,
+        "lower_bound": -92844.76,
+        "upper_bound": 773870.97
+      },
+      "floor_area_outliers_iqr": {
+        "count": 0,
+        "lower_bound": -293.0,
+        "upper_bound": 2574.2
+      }
+    },
+    "relationships": {
+      "total_clients": 2000,
+      "clients_with_sold_properties": 2000,
+      "clients_without_sold_properties": 0,
+      "orphan_client_refs_in_properties": 0
+    }
+  }
+}

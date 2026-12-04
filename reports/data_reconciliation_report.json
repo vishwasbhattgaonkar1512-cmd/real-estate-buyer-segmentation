@@ -1,0 +1,37 @@
+{
+  "reconciliation": [
+    {
+      "Stage": "Original raw property records",
+      "Records": 10000
+    },
+    {
+      "Stage": "Exact duplicate property records",
+      "Records": 0
+    },
+    {
+      "Stage": "Invalid property records",
+      "Records": 0
+    },
+    {
+      "Stage": "Missing critical identifiers (listing_id)",
+      "Records": 0
+    },
+    {
+      "Stage": "Other excluded records",
+      "Records": 0
+    },
+    {
+      "Stage": "Final retained property records",
+      "Records": 10000
+    },
+    {
+      "Stage": "Sold records",
+      "Records": 7305
+    },
+    {
+      "Stage": "Available records (client_ref missing)",
+      "Records": 2695
+    }
+  ],
+  "note": "Earlier mention of 9,244 rows was an outdated artifact; actual raw/cleaned properties.csv has 10,000 rows (7,305 Sold, 2,695 Available)."
+}

@@ -1,0 +1,22 @@
+{
+  "selected_k": 4,
+  "n_samples": 2000,
+  "n_features": 84,
+  "inertia": 16930.018134629157,
+  "silhouette_score_full": 0.1203,
+  "davies_bouldin_index": 1.9911,
+  "calinski_harabasz_score": 306.5292,
+  "stability_ari_from_metadata": 0.9083,
+  "cluster_size_distribution": {
+    "0": 560,
+    "1": 728,
+    "2": 48,
+    "3": 664
+  },
+  "cluster_percentages": {
+    "0": 28.0,
+    "1": 36.4,
+    "2": 2.4,
+    "3": 33.2
+  }
+}

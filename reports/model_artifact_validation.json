@@ -1,0 +1,23 @@
+{
+  "artifacts_present": {
+    "kmeans_model.pkl": true,
+    "preprocessing_pipeline.pkl": true,
+    "model_metadata.json": true
+  },
+  "feature_count_aligned": true,
+  "sample_predictions_reproducible": true,
+  "sample_predicted_clusters": [
+    3,
+    1,
+    1,
+    2,
+    2,
+    3,
+    2,
+    0,
+    1,
+    1
+  ],
+  "unknown_category_and_nan_handled": true,
+  "edge_predicted_cluster": 3
+}

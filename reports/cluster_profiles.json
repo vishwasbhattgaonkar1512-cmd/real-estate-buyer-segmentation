@@ -1,0 +1,178 @@
+[
+  {
+    "cluster_id": 0,
+    "n_buyers": 560,
+    "pct_buyers": 28.0,
+    "avg_age": 56.9,
+    "avg_satisfaction_score": 2.85,
+    "loan_applied_pct": 37.68,
+    "avg_purchase_count": 3.57,
+    "median_purchase_count": 4.0,
+    "total_sold_value": 619252205.29,
+    "avg_sold_value_per_buyer": 1105807.51,
+    "median_sold_value_per_buyer": 1105206.05,
+    "avg_property_price": 311641.36,
+    "total_sold_area_sqft": 2051866.54,
+    "avg_sold_area_per_buyer": 3664.05,
+    "avg_property_area_sqft": 1032.26,
+    "total_apartment_purchases": 1312,
+    "total_office_purchases": 687,
+    "top_client_type": "Individual",
+    "client_type_dist": {
+      "Individual": 533,
+      "Company": 27
+    },
+    "top_country": "USA",
+    "country_dist": {
+      "USA": 432,
+      "UK": 28,
+      "Canada": 25,
+      "France": 16,
+      "Belgium": 15
+    },
+    "top_region": "California",
+    "top_acquisition_purpose": "Home",
+    "acquisition_purpose_dist": {
+      "Home": 379,
+      "Investment": 181
+    },
+    "top_referral_channel": "Website",
+    "referral_channel_dist": {
+      "Website": 292,
+      "Agency": 211,
+      "Client": 57
+    }
+  },
+  {
+    "cluster_id": 1,
+    "n_buyers": 728,
+    "pct_buyers": 36.4,
+    "avg_age": 54.66,
+    "avg_satisfaction_score": 3.11,
+    "loan_applied_pct": 37.91,
+    "avg_purchase_count": 3.63,
+    "median_purchase_count": 4.0,
+    "total_sold_value": 1089312376.31,
+    "avg_sold_value_per_buyer": 1496308.21,
+    "median_sold_value_per_buyer": 1481802.98,
+    "avg_property_price": 416269.71,
+    "total_sold_area_sqft": 3580410.06,
+    "avg_sold_area_per_buyer": 4918.15,
+    "avg_property_area_sqft": 1366.98,
+    "total_apartment_purchases": 2296,
+    "total_office_purchases": 347,
+    "top_client_type": "Individual",
+    "client_type_dist": {
+      "Individual": 686,
+      "Company": 42
+    },
+    "top_country": "USA",
+    "country_dist": {
+      "USA": 570,
+      "UK": 33,
+      "Canada": 28,
+      "France": 20,
+      "Germany": 19
+    },
+    "top_region": "California",
+    "top_acquisition_purpose": "Home",
+    "acquisition_purpose_dist": {
+      "Home": 512,
+      "Investment": 216
+    },
+    "top_referral_channel": "Website",
+    "referral_channel_dist": {
+      "Website": 410,
+      "Agency": 255,
+      "Client": 63
+    }
+  },
+  {
+    "cluster_id": 2,
+    "n_buyers": 48,
+    "pct_buyers": 2.4,
+    "avg_age": 63.97,
+    "avg_satisfaction_score": 3.5,
+    "loan_applied_pct": 31.25,
+    "avg_purchase_count": 7.38,
+    "median_purchase_count": 7.0,
+    "total_sold_value": 117051892.17,
+    "avg_sold_value_per_buyer": 2438581.09,
+    "median_sold_value_per_buyer": 2488250.95,
+    "avg_property_price": 333492.79,
+    "total_sold_area_sqft": 387619.72,
+    "avg_sold_area_per_buyer": 8075.41,
+    "avg_property_area_sqft": 1104.45,
+    "total_apartment_purchases": 311,
+    "total_office_purchases": 43,
+    "top_client_type": "Individual",
+    "client_type_dist": {
+      "Individual": 47,
+      "Company": 1
+    },
+    "top_country": "USA",
+    "country_dist": {
+      "USA": 41,
+      "UK": 3,
+      "Canada": 1,
+      "Germany": 1,
+      "Belgium": 1
+    },
+    "top_region": "California",
+    "top_acquisition_purpose": "Home",
+    "acquisition_purpose_dist": {
+      "Home": 32,
+      "Investment": 16
+    },
+    "top_referral_channel": "Website",
+    "referral_channel_dist": {
+      "Website": 34,
+      "Agency": 12,
+      "Client": 2
+    }
+  },
+  {
+    "cluster_id": 3,
+    "n_buyers": 664,
+    "pct_buyers": 33.2,
+    "avg_age": 54.92,
+    "avg_satisfaction_score": 3.05,
+    "loan_applied_pct": 35.24,
+    "avg_purchase_count": 3.48,
+    "median_purchase_count": 3.0,
+    "total_sold_value": 695134487.07,
+    "avg_sold_value_per_buyer": 1046889.29,
+    "median_sold_value_per_buyer": 1038277.24,
+    "avg_property_price": 302121.61,
+    "total_sold_area_sqft": 2316188.64,
+    "avg_sold_area_per_buyer": 3488.24,
+    "avg_property_area_sqft": 1007.11,
+    "total_apartment_purchases": 2306,
+    "total_office_purchases": 3,
+    "top_client_type": "Individual",
+    "client_type_dist": {
+      "Individual": 631,
+      "Company": 33
+    },
+    "top_country": "USA",
+    "country_dist": {
+      "USA": 495,
+      "UK": 31,
+      "Canada": 31,
+      "Germany": 22,
+      "Australia": 20
+    },
+    "top_region": "California",
+    "top_acquisition_purpose": "Home",
+    "acquisition_purpose_dist": {
+      "Home": 462,
+      "Investment": 202
+    },
+    "top_referral_channel": "Website",
+    "referral_channel_dist": {
+      "Website": 367,
+      "Agency": 227,
+      "Client": 70
+    }
+  }
+]

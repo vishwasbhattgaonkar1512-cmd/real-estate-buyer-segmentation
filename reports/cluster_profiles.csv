@@ -1,0 +1,5 @@
+cluster_id,n_buyers,pct_buyers,avg_age,avg_satisfaction_score,loan_applied_pct,avg_purchase_count,median_purchase_count,total_sold_value,avg_sold_value_per_buyer,median_sold_value_per_buyer,avg_property_price,total_sold_area_sqft,avg_sold_area_per_buyer,avg_property_area_sqft,total_apartment_purchases,total_office_purchases,top_client_type,top_country,top_region,top_acquisition_purpose,top_referral_channel
+0,560,28.0,56.9,2.85,37.68,3.57,4.0,619252205.29,1105807.51,1105206.05,311641.36,2051866.54,3664.05,1032.26,1312,687,Individual,USA,California,Home,Website
+1,728,36.4,54.66,3.11,37.91,3.63,4.0,1089312376.31,1496308.21,1481802.98,416269.71,3580410.06,4918.15,1366.98,2296,347,Individual,USA,California,Home,Website
+2,48,2.4,63.97,3.5,31.25,7.38,7.0,117051892.17,2438581.09,2488250.95,333492.79,387619.72,8075.41,1104.45,311,43,Individual,USA,California,Home,Website
+3,664,33.2,54.92,3.05,35.24,3.48,3.0,695134487.07,1046889.29,1038277.24,302121.61,2316188.64,3488.24,1007.11,2306,3,Individual,USA,California,Home,Website
