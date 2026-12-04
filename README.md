@@ -55,6 +55,11 @@ python -m pytest -v
 streamlit run dashboard/app.py
 ```
 
+## Research & Audit Documentation
+- [Research Paper (Markdown)](research/research_paper.md)
+- [Research Paper (PDF)](research/research_paper.pdf)
+- [Research Paper Audit](research/RESEARCH_PAPER_AUDIT.md)
+
 ## Limitations & Future Scope
 - High-dimensional one-hot encoding (84 features) yields a modest Silhouette Score (`0.1203`); PCA/UMAP or Gower distance could improve cluster separation.
 - Income/net worth is not present in the dataset; financial metrics reflect observed transaction spend only.

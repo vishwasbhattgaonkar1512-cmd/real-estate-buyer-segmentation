@@ -27,7 +27,7 @@ Raw real estate CRM and listing tables separate client demographics from propert
 - Only `Sold` listings are aggregated into completed purchase metrics; `Available` listings are excluded from buyer spend and area totals.
 
 ## 7. Exploratory Data Analysis
-Across the 2,000 buyers, completed transactions total `7,315` units (`6,235` Apartments and `1,080` Offices), with a combined sold transaction value of `\$2,520,750,960.84` and total sold area of `8,336,084.96 sqft`.
+Across the 2,000 buyers, completed transactions total `7,305` units (`6,225` Apartments and `1,080` Offices), with a combined sold transaction value of `\$2,520,750,960.84` and total sold area of `8,336,084.96 sqft`.
 
 ## 8. Feature Engineering
 Customer-level aggregation (`src/feature_engineering.py`) produces 10 numerical features (`age`, `satisfaction_score`, `loan_applied_binary`, `purchase_count`, `total_sold_value`, `avg_sold_value`, `total_sold_area`, `avg_sold_area`, `apartment_purchase_count`, `office_purchase_count`) and 7 categorical attributes (`client_type`, `region`, `acquisition_purpose`, `referral_channel`, `country`, etc.).
